@@ -83,7 +83,7 @@ This dashboard helps stakeholders:
 ---
 
 ## 🔗 Links  
-- GitHub Repo: (your repo link)  
+- GitHub Repo: https://github.com/siddharajbarad7/Food-Delivery-Dashboard
 - LinkedIn Post: (your post link)  
 
 ---
