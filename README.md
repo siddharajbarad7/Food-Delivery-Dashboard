@@ -84,7 +84,7 @@ This dashboard helps stakeholders:
 
 ## 🔗 Links  
 - GitHub Repo: https://github.com/siddharajbarad7/Food-Delivery-Dashboard
-- LinkedIn Post: (your post link)  
+- LinkedIn Post: https://www.linkedin.com/posts/siddharaj-barad-8401aa2b8_powerbi-dataanalytics-businessintelligence-ugcPost-7468008422798548992-Nn17/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEwz_jABHo2fIaf-YrowMnE9PVq6fW5lICU
 
 ---
 
